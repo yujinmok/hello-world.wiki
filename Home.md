@@ -1,6 +1,6 @@
 # Welcome to the hello-world wiki!
 
-<img src="../title.jpg">
+<img src="./title.jpg">
 
 ---
 ## 프로젝트 구성
