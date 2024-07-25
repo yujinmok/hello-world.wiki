@@ -10,7 +10,7 @@
     - 브랜치 관리
     - 커밋 처리
     - 병합 처리
-  - Full Request(풀요청)
+  - Pull Request(풀요청)
     - Fork
     - Branch
     - Push
